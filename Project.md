@@ -1,3 +1,3 @@
 Project Title: Personal Organizer
 
-Use the initial Personal Organizer application project code for further development. The group needs to develop the code to include addition and modification of PersonalInfo, ContactDetails, Appointments and ShoppingList features. We will use the branching feature in Git so that the development can be branched (in parallel) for feat_PersonalInfo, feat_ContactDetails and feat_ShoppingList to be carried out by two developers.
+Use the initial Personal Organizer application project code for further development. The group needs to develop the code to include addition and modification of PersonalInfo, ContactDetails, Appointments and ShoppingList features. We will use the branching feature in Git so that the development can be branched (in parallel) for feat_PersonalInfo, feat_ContactDetails and feat_ShoppingList to be carried out by four developers.
