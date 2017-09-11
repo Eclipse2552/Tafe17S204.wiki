@@ -41,31 +41,21 @@ Microsoft Visual Studio is an integrated development environment developed by Mi
 ### The Features
 
 ***
-<b>Term</b> 
+<b>Personal Info</b> 
 
-The term feature is used to process (add and modify) records related to terms.
-
-<u>Attributes:</u>
-1. TermsID
-2. Description
-3. DueDays
+The PersonalInfo feature is used to maintain(add, update and delete) personal info.
 
 ***
-<b>State</b>
+<b>Contact Details</b>
 
-The state feature is used to process records related to states.
-
-<u>Attributes:</u>
-1. StateCode
-2. StateName
-3. FirstZipCode
-4. LastZipCode
+The ContactDetails feature is used to maintain contact details.
 
 ***
-<b>GLAccount</b>
+<b>Appointments</b>
 
-The GLAccount feature is used to process records related to GLAccounts.
+The Appointments feature is used to maintain the appointments.
 
-<u>Attributes:</u>
-1. AccountNo
-2. Description
+***
+<b>Shopping List</b>
+
+The ShoppingList feature is used to maintain the appointments.
